@@ -3,10 +3,10 @@
 *2 episode(s) cover this topic.*
 
 
-## Episode 133: AI vs Corruption  The Invisible Handshake
+## Episode 139: AI vs Corruption  The Invisible Handshake
 
 **URL:** https://www.youtube.com/watch?v=hLcQfL5VSk4
 
-## Episode 161: Agentic AI and the Swarm Attack Era
+## Episode 167: Agentic AI and the Swarm Attack Era
 
 **URL:** https://www.youtube.com/watch?v=3oL3KUwkqkw

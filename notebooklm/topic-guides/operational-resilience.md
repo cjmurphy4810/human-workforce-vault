@@ -3,10 +3,10 @@
 *2 episode(s) cover this topic.*
 
 
-## Episode 161: Agentic AI and the Swarm Attack Era
+## Episode 167: Agentic AI and the Swarm Attack Era
 
 **URL:** https://www.youtube.com/watch?v=3oL3KUwkqkw
 
-## Episode 222: When AI Efficiency Becomes an Automation Arms Race
+## Episode 228: When AI Efficiency Becomes an Automation Arms Race
 
 **URL:** https://www.youtube.com/watch?v=_4Cayu-GHMc
