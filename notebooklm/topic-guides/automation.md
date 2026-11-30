@@ -3,22 +3,22 @@
 *5 episode(s) cover this topic.*
 
 
-## Episode 139: AI vs Corruption  The Invisible Handshake
+## Episode 149: AI vs Corruption  The Invisible Handshake
 
 **URL:** https://www.youtube.com/watch?v=hLcQfL5VSk4
 
-## Episode 203: The Trillion Dollar AI Reality Check
+## Episode 213: The Trillion Dollar AI Reality Check
 
 **URL:** https://www.youtube.com/watch?v=YXxf_3euA8c
 
-## Episode 228: When AI Efficiency Becomes an Automation Arms Race
+## Episode 238: When AI Efficiency Becomes an Automation Arms Race
 
 **URL:** https://www.youtube.com/watch?v=_4Cayu-GHMc
 
-## Episode 451: Thriving with AI at Work and in Life.
+## Episode 485: Thriving with AI at Work and in Life.
 
 **URL:** https://www.youtube.com/watch?v=iQ5XwLslkVY
 
-## Episode 463: Use AI as a Teammate, not an Enemy.
+## Episode 497: Use AI as a Teammate, not an Enemy.
 
 **URL:** https://www.youtube.com/watch?v=zYvbgp5n_vg
