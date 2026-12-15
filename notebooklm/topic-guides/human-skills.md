@@ -3,30 +3,30 @@
 *7 episode(s) cover this topic.*
 
 
-## Episode 184: Agentic AI and the Swarm Attack Era
+## Episode 188: Agentic AI and the Swarm Attack Era
 
 **URL:** https://www.youtube.com/watch?v=3oL3KUwkqkw
 
-## Episode 220: The Trillion Dollar AI Reality Check
+## Episode 224: The Trillion Dollar AI Reality Check
 
 **URL:** https://www.youtube.com/watch?v=YXxf_3euA8c
 
-## Episode 245: When AI Efficiency Becomes an Automation Arms Race
+## Episode 249: When AI Efficiency Becomes an Automation Arms Race
 
 **URL:** https://www.youtube.com/watch?v=_4Cayu-GHMc
 
-## Episode 266: Polished Fiction  When AI Sounds Right but Isn’t
+## Episode 270: Polished Fiction  When AI Sounds Right but Isn’t
 
 **URL:** https://www.youtube.com/watch?v=h3tc5tSjcZI
 
-## Episode 521: Thriving with AI at Work and in Life.
+## Episode 560: Thriving with AI at Work and in Life.
 
 **URL:** https://www.youtube.com/watch?v=iQ5XwLslkVY
 
-## Episode 522: KZAK Endorses The Human Workforce Podcast Series
+## Episode 561: KZAK Endorses The Human Workforce Podcast Series
 
 **URL:** https://www.youtube.com/watch?v=gL8rNVaCo1w
 
-## Episode 533: Use AI as a Teammate, not an Enemy.
+## Episode 572: Use AI as a Teammate, not an Enemy.
 
 **URL:** https://www.youtube.com/watch?v=zYvbgp5n_vg

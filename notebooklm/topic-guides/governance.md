@@ -3,30 +3,30 @@
 *7 episode(s) cover this topic.*
 
 
-## Episode 156: AI vs Corruption  The Invisible Handshake
+## Episode 160: AI vs Corruption  The Invisible Handshake
 
 **URL:** https://www.youtube.com/watch?v=hLcQfL5VSk4
 
-## Episode 184: Agentic AI and the Swarm Attack Era
+## Episode 188: Agentic AI and the Swarm Attack Era
 
 **URL:** https://www.youtube.com/watch?v=3oL3KUwkqkw
 
-## Episode 220: The Trillion Dollar AI Reality Check
+## Episode 224: The Trillion Dollar AI Reality Check
 
 **URL:** https://www.youtube.com/watch?v=YXxf_3euA8c
 
-## Episode 245: When AI Efficiency Becomes an Automation Arms Race
+## Episode 249: When AI Efficiency Becomes an Automation Arms Race
 
 **URL:** https://www.youtube.com/watch?v=_4Cayu-GHMc
 
-## Episode 266: Polished Fiction  When AI Sounds Right but Isn’t
+## Episode 270: Polished Fiction  When AI Sounds Right but Isn’t
 
 **URL:** https://www.youtube.com/watch?v=h3tc5tSjcZI
 
-## Episode 441: AI Stopped Asking Permission #technology #ai #shorts
+## Episode 480: AI Stopped Asking Permission #technology #ai #shorts
 
 **URL:** https://www.youtube.com/watch?v=lmP5EvSvpM4
 
-## Episode 502: The Rise of Synthetic Media and AI Content
+## Episode 541: The Rise of Synthetic Media and AI Content
 
 **URL:** https://www.youtube.com/watch?v=ccBJlt_Tflo

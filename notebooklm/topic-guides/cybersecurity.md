@@ -3,10 +3,10 @@
 *2 episode(s) cover this topic.*
 
 
-## Episode 156: AI vs Corruption  The Invisible Handshake
+## Episode 160: AI vs Corruption  The Invisible Handshake
 
 **URL:** https://www.youtube.com/watch?v=hLcQfL5VSk4
 
-## Episode 184: Agentic AI and the Swarm Attack Era
+## Episode 188: Agentic AI and the Swarm Attack Era
 
 **URL:** https://www.youtube.com/watch?v=3oL3KUwkqkw
